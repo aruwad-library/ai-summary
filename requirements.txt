@@ -1,0 +1,69 @@
+# pip install --only-binary=lxml -r requirements.txt    # for missing lxml wheel
+
+# ML
+pandas
+matplotlib
+scikit-learn
+seaborn
+category_encoders
+optuna
+optuna-dashboard
+xgboost
+lightgbm
+catboost
+
+# torch
+# pip install torch==2.12.1 torchvision==0.27.1 --index-url https://download.pytorch.org/whl/cu130      # for rtx5090.
+# torch
+# torchvision
+torchinfo
+torchtune
+torchao
+
+# NLP
+transformers
+datasets
+evaluate
+bert_score
+accelerate
+sentence-transformers
+peft
+bitsandbytes
+trl
+lm_eval[hf]
+
+# RAG
+qdrant-client
+ir-measures
+fastembed
+faiss-cpu
+rank-bm25
+llama_index
+llama-index-llms-ollama
+networkx
+pyvis
+
+# Agent
+langchain
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
+langchain-qdrant
+langgraph-checkpoint-sqlite
+langmem
+sqlite-vec
+sqlite_utils
+deepagents
+
+# Tools
+ruff
+wikipedia-api
+
+# Misc
+kaggle
+kagglehub
+openpyxl
+plotly
+bs4
+pygraphviz
+grandalf

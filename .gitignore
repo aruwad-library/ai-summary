@@ -1,0 +1,12 @@
+# General
+.venv/
+
+# Custom
+tmp/
+data/
+logs/
+lib/
+
+*.sqlite
+*.json
+*.jsonl
